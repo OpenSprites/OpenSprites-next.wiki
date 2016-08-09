@@ -34,3 +34,10 @@
 16. Create a new file in with `nano .env` and copy in the [config file](https://github.com/OpenSprites/OpenSprites-next/wiki/Example-Config).
 17. Replace the database username an password with the MongoDB credentials made earlier. Change the hostname to the IP address or domain where the website is being hosted.
 18. Run `npm install`, followed by `npm run build`, and finally `npm start` to run the server.
+
+##Errors
+If you get errors during install, try running the following commands.
+```npm rebuild lwip
+npm rebuild bcrypt
+npm rebuild canvas
+```
