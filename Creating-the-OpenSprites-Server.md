@@ -1,3 +1,4 @@
+# Initial Setup
 1. Create a new 64bit Ubuntu Server LTS installation. This guide assumes the server is remote and SSH has already been installed.
 2. Log in via SSH into the root account.
 3. Update packages using `apt-get update` and `apt-get upgrade`.
