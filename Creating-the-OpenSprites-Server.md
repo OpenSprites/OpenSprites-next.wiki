@@ -37,7 +37,8 @@
 
 ##Errors
 If you get errors during install, try running the following commands.
-```npm rebuild lwip
+```
+npm rebuild lwip
 npm rebuild bcrypt
 npm rebuild canvas
 ```
