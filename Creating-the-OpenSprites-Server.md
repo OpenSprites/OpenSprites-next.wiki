@@ -12,3 +12,12 @@
 10. Open the SSH server configuration file with `nano /etc/ssh/sshd_config` and use CTRL-W to find `PermitRootLogin` and `PasswordAuthentication`. Set the values for both to `no`.
 11. Restart the SSH server for the changes to come into effect `service ssh restart`.
 12. Allow the following ports through the firewall with `ufw allow 22`, `ufw allow 80`, `ufw allow 443`, and finally, `ufw enable`.
+13. Close the root SSH session and continue using the non-root account.
+
+##Installing OpenSprites-Next
+1. Install build essential and the GNU C++ compiler using `apt-get install build-essential g++`.
+2. Make sure you are in `/home/osuser` before downloading node.js 6.2.2 with 
+`wget https://nodejs.org/download/release/v6.2.2/node-v6.2.2.tar.gz`.
+3. Extract the archive with `tar -xvf node-v6.2.2.tar.gz` and then delete it to save space by running `rm node-v6.2.2.tar.gz`.
+4. Using `cd`, enter the new directory.
+5. Run `./configure`, followed by `make` and finally `sudo make install`. This may take a while.
