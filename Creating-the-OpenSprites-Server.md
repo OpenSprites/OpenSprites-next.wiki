@@ -1,4 +1,4 @@
-1. Create a new 64bit Ubuntu LTS installation.
+1. Create a new 64bit Ubuntu Server LTS installation. This guide assumes the server is remote and SSH has already been installed.
 2. Log in via SSH into the root account.
 3. Update packages using `apt-get update` and `apt-get upgrade`.
 4. Change the hostname with `hostname opensprites` and edit `/etc/hostname`, and then reboot.
@@ -8,4 +8,6 @@
 7. Open the sudoers file by running `visudo`. Add the line `osuser ALL=(ALL) ALL`.
 8. On your local machine, use `ssh-keygen -t rsa` to generate a new RSA key for authentication.
 9. You will now need to copy _id_rsa.pub_ to the server with `ssh-copy-id osuser@<host>`.
-10. 
+10. Open the SSH server configuration file with `nano /etc/ssh/sshd_config` and use CTRL-W to find `PermitRootLogin` and `PasswordAuthentication`. Set the values for both to `no`.
+11. Restart the SSH server for the changes to come into effect `service ssh restart`.
+12. Allow the following ports through the firewall with `ufw allow 22`, `ufw allow 80`, `ufw allow 443`, and finally, `ufw enable`.
